@@ -10,6 +10,7 @@ dependencies = [
     "langchain-openai>=1.3.3",
     "langchain-tavily>=0.2.18",
     "langgraph>=1.2.8",
-    "langsmith>=0.9.8",
+    "langgraph-cli[inmem]>=0.4.30",
+    "langsmith[cli]>=0.9.8",
     "python-dotenv>=1.2.2",
 ]
