@@ -10,7 +10,7 @@ def get_current_date():
 import json
 
 search_tool = TavilySearch(
-    max_results=3,
+    max_results=2,
     search_depth="basic",
     include_answer=True
 )
@@ -35,11 +35,11 @@ def web_search(query: str) -> str:
             formatted_results = []
             for item in data:
                 content = item.get("content", "")
-                if len(content) > 300:
-                    content = content[:300] + "..."
+                if len(content) > 200:
+                    content = content[:200] + "..."
                 url = item.get("url", "N/A")
                 formatted_results.append(f"- {content} (Source: {url})")
-            return "\n".join(formatted_results)[:1200]
+            return "\n".join(formatted_results)[:600]
             
         return str(data)[:1200] + "\n[Truncated]"
     except Exception as e:
